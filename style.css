@@ -1,0 +1,46 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffeef2;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+}
+
+#display-image {
+    max-width: 300px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease; /* Smooth growing effect */
+}
+
+#yesButton {
+    background-color: #e00d06;
+    color: white;
+}
+
+#noButton {
+    background-color: #f44336;
+    color: white;
+}
